@@ -1,3 +1,3 @@
-# gh spike
+# app
 
-Scratch repo. Safe to delete.
+A shopping cart. `total(items)` returns the sum of item prices.
