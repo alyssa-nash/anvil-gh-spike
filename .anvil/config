@@ -1,0 +1,2 @@
+test_command=node --test
+deliver=local
